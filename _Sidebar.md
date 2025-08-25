@@ -38,6 +38,9 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%A0%84%EB%9E%B5-%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9%EA%B8%B0">전략 패턴 적용기</a></li>
         </ul>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Refresh-Token%EC%97%90-%EB%8C%80%ED%95%9C-%EB%85%BC%EC%9D%98">Refresh Token을 UUID로 할까 JWT로 할까?</a></li>
+        </ul>
     </details>
     <details>
         <summary>
