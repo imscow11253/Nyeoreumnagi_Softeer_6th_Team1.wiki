@@ -22,7 +22,7 @@ HMG Softeer 6기 1조 `전과자들` 깃허브 위키 메인입니다.
 
 
 
-# ✏️ [작업로그]()
+# ✏️ [작업로그](https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%EC%9E%91%EC%97%85%EB%A1%9C%EA%B7%B8)
 개발하면서 생긴 고민, 기술 내용을 정리했습니다. 
 
 
