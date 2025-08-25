@@ -25,4 +25,7 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4--%EC%A4%91-Writer-%EA%B5%AC%ED%98%84%EC%B2%B4-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95">Batch 프로세스 중 Writer 구현체 선택 과정</a></li>
         </ul>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch%EB%A5%BC-%EC%8D%A8%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0">우리가 Spring Batch를 써야하는 이유</a></li>
+        </ul>
     </details>
