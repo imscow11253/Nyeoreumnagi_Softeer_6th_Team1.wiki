@@ -17,9 +17,21 @@
     <summary>
         🐥 Frontend
     </summary>
-    <ul>
-        <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85">프론트엔드 프로젝트 세팅</a></li>
-    </ul>
+    <details>
+        <summary>
+            &emsp;프로젝트 개요
+        </summary>
+        <ul>
+           <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85">프론트엔드 프로젝트 세팅</a></li>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            &emsp;작업 로그
+        </summary>
+        <ul>
+        </ul>
+    </details>
 </details>
 <details>
     <summary>
