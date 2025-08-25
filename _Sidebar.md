@@ -49,11 +49,17 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%ED%95%99%EC%8A%B5">Spring Batch에 대해서 공부해보자</a></li>
         </ul>
-        <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EB%82%A0%EC%94%A8-%EA%B4%80%EB%A0%A8-Table-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%B0%8F-%EC%A0%95%ED%95%A9%EC%84%B1-%EC%9D%B4%EC%8A%88%EB%A5%BC-%ED%95%B4%EA%B2%B0%ED%95%B4%EB%B3%B4%EC%9E%90..!!">날씨 관련 Table 동시성 및 정합성 이슈를 해결해보자..!!</a></li>
+      <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-GeoHash-%EA%B8%B0%EB%B0%98%EC%9D%98-%EA%B3%B5%EA%B0%84-%ED%95%84%ED%84%B0%EB%A7%81%EC%9C%BC%EB%A1%9C-%EC%A7%91%EA%B3%84-%EC%97%B0%EC%82%B0-%EC%A4%84%EC%9D%B4%EA%B8%B0">GeoHash 기반의 공간 필터링으로 집계 연산 줄이기</a></li>
         </ul>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%E2%80%90-%EB%A7%88%EB%B2%95-%EA%B0%99%EC%9D%80-AsyncItemProcessor">Spring Batch - 마법 같은 AsyncItemProcessor</a></li>
+        </ul>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EB%82%A0%EC%94%A8-%EA%B4%80%EB%A0%A8-Table-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%B0%8F-%EC%A0%95%ED%95%A9%EC%84%B1-%EC%9D%B4%EC%8A%88%EB%A5%BC-%ED%95%B4%EA%B2%B0%ED%95%B4%EB%B3%B4%EC%9E%90..!!">날씨 관련 Table 동시성 및 정합성 이슈를 해결해보자..!!</a></li>
+        </ul>
+     <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EB%B0%98%EA%B2%BD-5km-%EB%82%B4-%EC%9D%B4%EC%9B%83-%EB%86%8D%EC%9E%91%EC%97%85-%ED%98%84%ED%99%A9-%EC%A7%91%EA%B3%84-%EA%B8%B0%EB%8A%A5-(1%EC%B0%A8-%EA%B5%AC%ED%98%84-:-%EC%9D%BD%EA%B8%B0-%EC%8B%9C%EC%A0%90%EC%97%90-%EC%B2%98%EB%A6%AC)">반경 5km 내 이웃 농작업 현황 집계 기능 (1차 구현 : 읽기 시점에 처리)</a></li>
         </ul>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%8A%A4%EC%9C%84%ED%95%91-%EB%9D%BC%EC%9D%B8-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%A0%81%EC%9A%A9%EA%B8%B0">스위핑 라인 알고리즘 적용기</a></li>
