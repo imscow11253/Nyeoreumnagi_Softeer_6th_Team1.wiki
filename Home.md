@@ -27,7 +27,7 @@ HMG Softeer 6기 1조 `전과자들` 깃허브 위키 메인입니다.
 
 
 
-# ⚽️ [트러블슈팅]()
+# ⚽️ [트러블슈팅](https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 개발하면서 발생한 버그를 해결한 사례입니다. 
 
 
