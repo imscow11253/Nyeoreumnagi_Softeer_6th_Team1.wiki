@@ -38,28 +38,28 @@
             &emsp;작업 로그
         </summary>
         <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch%EA%B0%80-update-%EC%A4%91%EC%9D%BC-%EB%95%8C-api-server%EC%97%90%EC%84%9C-read-%ED%95%98%EB%A9%B4-DB%EC%97%90%EC%84%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%A0%EA%B9%8C%3F">Batch가 update 중일 때 api server에서 read 하면 DB에서 어떻게 동작할까?</a></li>
+        </ul>
+        <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95">CI CD 파이프라인 구축</a></li>
+        </ul>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EB%82%A0%EC%94%A8-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90-Shadow-Table-%EC%A0%84%EB%9E%B5-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0">Shadow Table 전략 적용하기</a></li>
         </ul>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%ED%95%99%EC%8A%B5">Spring Batch에 대해서 공부해보자</a></li>
         </ul>
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%E2%80%90-%EB%A7%88%EB%B2%95-%EA%B0%99%EC%9D%80-AsyncItemProcessor">Spring Batch - 마법 같은 AsyncItemProcessor</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EB%82%A0%EC%94%A8-%EA%B4%80%EB%A0%A8-Table-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%B0%8F-%EC%A0%95%ED%95%A9%EC%84%B1-%EC%9D%B4%EC%8A%88%EB%A5%BC-%ED%95%B4%EA%B2%B0%ED%95%B4%EB%B3%B4%EC%9E%90..!!">날씨 관련 Table 동시성 및 정합성 이슈를 해결해보자..!!</a></li>
         </ul>
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%A0%84%EB%9E%B5-%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9%EA%B8%B0">전략 패턴 적용기</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%E2%80%90-%EB%A7%88%EB%B2%95-%EA%B0%99%EC%9D%80-AsyncItemProcessor">Spring Batch - 마법 같은 AsyncItemProcessor</a></li>
         </ul>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%8A%A4%EC%9C%84%ED%95%91-%EB%9D%BC%EC%9D%B8-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%A0%81%EC%9A%A9%EA%B8%B0">스위핑 라인 알고리즘 적용기</a></li>
         </ul>
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch%EA%B0%80-update-%EC%A4%91%EC%9D%BC-%EB%95%8C-api-server%EC%97%90%EC%84%9C-read-%ED%95%98%EB%A9%B4-DB%EC%97%90%EC%84%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%A0%EA%B9%8C%3F">Batch가 update 중일 때 api server에서 read 하면 DB에서 어떻게 동작할까?</a></li>
-        </ul>
-        <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EB%82%A0%EC%94%A8-%EA%B4%80%EB%A0%A8-Table-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%B0%8F-%EC%A0%95%ED%95%A9%EC%84%B1-%EC%9D%B4%EC%8A%88%EB%A5%BC-%ED%95%B4%EA%B2%B0%ED%95%B4%EB%B3%B4%EC%9E%90..!!">날씨 관련 Table 동시성 및 정합성 이슈를 해결해보자..!!</a></li>
-        </ul>
-        <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EB%82%A0%EC%94%A8-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90-Shadow-Table-%EC%A0%84%EB%9E%B5-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0">Shadow Table 전략 적용하기</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%A0%84%EB%9E%B5-%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9%EA%B8%B0">전략 패턴 적용기</a></li>
         </ul>
     </details>
     <details>
@@ -67,16 +67,17 @@
             &emsp;트러블 슈팅
         </summary>
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EB%8F%8C%EB%A6%B4-%EB%95%8C%EB%A7%88%EB%8B%A4-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%8B%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%3F">테스트를 돌릴 때마다 결과가 달라진다?</a></li>
-        </ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-Job%EC%9D%B4-%EC%9D%BC%ED%9A%8C%EC%9A%A9%EC%9C%BC%EB%A1%9C-%EC%93%B0%EC%9D%B4%EB%8A%94-%ED%98%84%EC%83%81..">Batch Job이 일회용으로 쓰이는 현상..</a></li>
+        </ul>  
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-%EB%8F%8C%EB%A6%AC%EB%8B%A4%EA%B0%80-Deadlock-%EB%A7%8C%EB%82%9C-%EC%8D%B0">Batch 돌리다가 DeadLock 만난 썰</a></li>
         </ul>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%97%AC%EB%9F%AC-Job%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EA%B0%99%EC%9D%80-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%88%98%EC%A0%95%ED%95%A0-%EB%95%8C,-%EB%8D%AE%EC%96%B4-%EC%93%B0%EC%97%AC%EC%A7%80%EB%8A%94-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EB%B0%8F-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0">여러 Job이 동시에 같은 테이블 수정할 때, 덮어 쓰여지는 오류 해결 및 성능 개선</a></li>
-        </ul>   
+        </ul> 
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-Job%EC%9D%B4-%EC%9D%BC%ED%9A%8C%EC%9A%A9%EC%9C%BC%EB%A1%9C-%EC%93%B0%EC%9D%B4%EB%8A%94-%ED%98%84%EC%83%81..">Batch Job이 일회용으로 쓰이는 현상..</a></li>
-        </ul>   
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EB%8F%8C%EB%A6%B4-%EB%95%8C%EB%A7%88%EB%8B%A4-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%8B%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%3F">테스트를 돌릴 때마다 결과가 달라진다?</a></li>
+        </ul>
+   
     </details>
 </details>
