@@ -66,5 +66,8 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EB%8F%8C%EB%A6%B4-%EB%95%8C%EB%A7%88%EB%8B%A4-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%8B%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%3F">테스트를 돌릴 때마다 결과가 달라진다?</a></li>
         </ul>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-%EB%8F%8C%EB%A6%AC%EB%8B%A4%EA%B0%80-Deadlock-%EB%A7%8C%EB%82%9C-%EC%8D%B0">Batch 돌리다가 DeadLock 만난 썰</a></li>
+        </ul>
     </details>
 </details>
