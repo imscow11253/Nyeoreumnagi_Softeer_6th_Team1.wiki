@@ -41,6 +41,9 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Refresh-Token%EC%97%90-%EB%8C%80%ED%95%9C-%EB%85%BC%EC%9D%98">Refresh Token을 UUID로 할까 JWT로 할까?</a></li>
         </ul>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%8A%A4%EC%9C%84%ED%95%91-%EB%9D%BC%EC%9D%B8-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%A0%81%EC%9A%A9%EA%B8%B0">스위핑 라인 알고리즘 적용기</a></li>
+        </ul>
     </details>
     <details>
         <summary>
