@@ -6,6 +6,9 @@
     <ul>
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5B1%ED%8C%80%5D-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
     </ul>
+<ul>
+        <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C-%EB%AA%85%EC%84%B8">에러코드 명세</a></li>
+    </ul>
 </details>
 <details>
     <summary>
