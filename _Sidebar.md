@@ -1,23 +1,27 @@
 <h1> 1팀 개발 로그 </h1>
+<details>
+    <summary>
+        🤝 공통
+    </summary>
+    <ul>
+        <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5B1%ED%8C%80%5D-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
+    </ul>
+</details>
+<details>
+    <summary>
+        🐥 Frontend
+    </summary>
+    <ul>
+        <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85">프론트엔드 프로젝트 세팅</a></li>
+    </ul>
+</details>
+<details>
+    <summary>
+        🤖 Backend
+    </summary>
     <details>
         <summary>
-            🤝 공통
-        </summary>
-        <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5B1%ED%8C%80%5D-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
-        </ul>
-    </details>
-    <details>
-        <summary>
-            🐥 Frontend
-        </summary>
-        <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85">프론트엔드 프로젝트 세팅</a></li>
-        </ul>
-    </details>
-    <details>
-        <summary>
-            🤖 Backend
+            작업 로그
         </summary>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95">CI CD 파이프라인 구축</a></li>
@@ -32,3 +36,12 @@
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%ED%95%99%EC%8A%B5">Spring Batch에 대해서 공부해보자</a></li>
         </ul>
     </details>
+    <details>
+        <summary>
+            트러블 슈팅
+        </summary>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EB%8F%8C%EB%A6%B4-%EB%95%8C%EB%A7%88%EB%8B%A4-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%8B%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%3F">테스트를 돌릴 때마다 결과가 달라진다?</a></li>
+        </ul>
+    </details>
+</details>
