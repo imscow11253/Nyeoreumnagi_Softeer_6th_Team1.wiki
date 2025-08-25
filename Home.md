@@ -17,7 +17,7 @@ HMG Softeer 6기 1조 `전과자들` 깃허브 위키 메인입니다.
 
 
 
-# 📢 [논의]()
+# 📢 [논의](https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%EB%85%BC%EC%9D%98)
 저희 팀이 개발하면서 논의한 내용을 정리했습니다. 
 
 
