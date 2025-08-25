@@ -21,7 +21,7 @@
     </summary>
     <details>
         <summary>
-            &emsp;&emsp;작업 로그
+            &emsp;작업 로그
         </summary>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95">CI CD 파이프라인 구축</a></li>
@@ -38,7 +38,7 @@
     </details>
     <details>
         <summary>
-            &emsp;&emsp;트러블 슈팅
+            &emsp;트러블 슈팅
         </summary>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EB%8F%8C%EB%A6%B4-%EB%95%8C%EB%A7%88%EB%8B%A4-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%8B%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%3F">테스트를 돌릴 때마다 결과가 달라진다?</a></li>
