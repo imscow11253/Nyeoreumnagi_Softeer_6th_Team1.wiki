@@ -28,4 +28,7 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch%EB%A5%BC-%EC%8D%A8%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0">우리가 Spring Batch를 써야하는 이유</a></li>
         </ul>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%ED%95%99%EC%8A%B5">Spring Batch에 대해서 공부해보자</a></li>
+        </ul>
     </details>
