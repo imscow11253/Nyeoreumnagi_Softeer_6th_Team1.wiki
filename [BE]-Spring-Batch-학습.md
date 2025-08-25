@@ -1,6 +1,6 @@
 # 🌱 Spring Batch에 대해서 공부해보자. 
 
-## 📌 Spring Bathc란?
+## 📌 Spring Batch란?
 
 - 배치 애플리케이션
     1. 일정 주기로 어떤 일련의 작업을 수행해야 할 때
