@@ -19,7 +19,6 @@
     <summary>
         🤖 Backend
     </summary>
-    </details>
     <details>
         <summary>
             &emsp;논의
