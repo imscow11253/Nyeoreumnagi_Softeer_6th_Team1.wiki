@@ -44,6 +44,9 @@
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%ED%95%99%EC%8A%B5">Spring Batch에 대해서 공부해보자</a></li>
         </ul>
         <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%E2%80%90-%EB%A7%88%EB%B2%95-%EA%B0%99%EC%9D%80-AsyncItemProcessor">Spring Batch - 마법 같은 AsyncItemProcessor</a></li>
+        </ul>
+        <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%A0%84%EB%9E%B5-%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9%EA%B8%B0">전략 패턴 적용기</a></li>
         </ul>
         <ul>
