@@ -6,9 +6,14 @@ Batch의 청크 단위 스텝을 간단히 시각화하여 정리했습니다.
 
 레코드를 모아 하나의 청크로 묶은 다음, 이 청크 단위로 트랜젝션을 수행하는 처리 모델입니다. 하나의 청크가 커밋의 단위이며 각 청크는 개별적인 트랜젝션으로 처리됩니다. 청크 단위로 레코드를 기록하기 때문에 쓰기 측면에서 좋은 성능을 얻기 위해서는 청크의 크기를 어느정도 크게 설정하는 것이 좋습니다.
 
+스텝은 일반적으로 3개의 하위 요소로 구성됩니다.
+- Reader: 데이터 추출
+- Processor: 데이터 가공
+- Writer: 데이터 적재
 
-
-<img width="1163" height="964" alt="Batch step flow" src="https://github.com/user-attachments/assets/915fc3b8-8c43-49e4-8723-091fd8b5255e" />
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/915fc3b8-8c43-49e4-8723-091fd8b5255e" alt="job_time" width="800">
+</div>
 
 #### 참고 자료
 
