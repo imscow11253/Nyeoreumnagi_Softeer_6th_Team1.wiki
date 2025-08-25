@@ -4,5 +4,5 @@
 ### zustand
 ### TanStack Query
 ## 라이브러리
-### Recharts
+### recharts
 ### day.js
