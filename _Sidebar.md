@@ -21,7 +21,8 @@
         </ul>
 <h3>&emsp;트러블 슈팅</h3>
         <ul>
-<li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%A0%95%EB%B3%B4">1. 프로젝트 기본 정보</a></li>
+<li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-React-useEffect-%EB%94%94%ED%8E%9C%EB%8D%98%EC%8B%9C-%EA%B2%BD%EA%B3%A0-%EB%94%94%EB%B2%84%EA%B9%85:-%EC%99%9C-%EC%96%B4%EB%96%A4-%ED%95%A8%EC%88%98%EB%8A%94-%EA%B2%BD%EA%B3%A0%EA%B0%80-%EC%97%86%EC%9D%84%EA%B9%8C%3F">React useEffect 디펜던시 경고 디버깅: 왜 어떤 함수는 경고가 없을까?
+ </a></li>
         </ul>
 
 <h2>🤖 Backend</h2>
