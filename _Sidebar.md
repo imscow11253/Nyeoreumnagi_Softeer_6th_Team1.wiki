@@ -4,6 +4,7 @@
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8">기능 명세</a></li>
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5B1%ED%8C%80%5D-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C-%EB%AA%85%EC%84%B8">에러코드 명세</a></li>
+        <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%ED%99%94%EB%AA%A9">화목한 우리팀</a></li>
     </ul>
 
 
@@ -11,19 +12,13 @@
 
 <h3>&emsp;프로젝트 개요</h3>
         <ul>
-<li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%A0%95%EB%B3%B4">1. 프로젝트 기본 정보</a></li>
-           <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">2. 적용 기술 선정</a></li>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0">3. 디렉토리 구조</a></li>
+           <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%A0%95%EB%B3%B4">1. 프로젝트 기본 정보</a></li>
+           <li><a href="http://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">2. 적용 기술 선정</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0">3. 디렉토리 구조</a></li>
         </ul>
 <h3>&emsp;작업 로그</h3>
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0">OpenApi Generator 적용기</a></li>
-        </ul>
-<h3>&emsp;트러블 슈팅</h3>
-        <ul>
-<li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-React-useEffect-%EB%94%94%ED%8E%9C%EB%8D%98%EC%8B%9C-%EA%B2%BD%EA%B3%A0-%EB%94%94%EB%B2%84%EA%B9%85:-%EC%99%9C-%EC%96%B4%EB%96%A4-%ED%95%A8%EC%88%98%EB%8A%94-%EA%B2%BD%EA%B3%A0%EA%B0%80-%EC%97%86%EC%9D%84%EA%B9%8C%3F">React useEffect 디펜던시 경고 디버깅: 왜 어떤 함수는 경고가 없을까?
- </a></li>
-<li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%BC%B0%EC%9D%84-%EB%95%8C%EB%A7%8C-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EC%BD%94%EB%93%9C%EA%B0%80-%EC%9E%88%EB%8B%A4%E2%80%A6%3F"> 개발자 도구에서만 실행되는 코드가 있다..? </a>
+            <li><a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0“>OpenApi Generator 적용기</a></li>
         </ul>
 
 <h2>🤖 Backend</h2>
