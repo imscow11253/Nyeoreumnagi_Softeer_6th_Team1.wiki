@@ -7,7 +7,7 @@
     </ul>
 
 
-<h2>🐥 Frontend</h2>a
+<h2>🐥 Frontend</h2>
 
 <h3>&emsp;프로젝트 개요</h3>
         <ul>
