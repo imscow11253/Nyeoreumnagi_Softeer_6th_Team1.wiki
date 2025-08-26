@@ -72,9 +72,8 @@ runs-on: ubuntu-latest
 
 ```
 
-- PR에서 **머지 대상 브랜치와 합쳐진 상태의 코드**를 체크아웃합니다.
-- PR 리뷰 시 실제 머지 이후의 빌드 가능성을 미리 테스트할 수 있습니다.
-
+- PR에서 **머지 대상 브랜치와 합쳐진 상태의 코드**를 체크아웃
+- PR 리뷰 시 실제 머지 이후의 빌드 가능성을 미리 테스트
 ---
 
 #### **2) Node.js 설치**
@@ -87,8 +86,7 @@ runs-on: ubuntu-latest
 
 ```
 
-- Node.js 22 버전을 설치합니다.
-- `pnpm` 사용을 위해 Node.js가 반드시 필요합니다.
+- Node.js 22 버전을 설치
 
 ---
 
@@ -115,7 +113,7 @@ runs-on: ubuntu-latest
 ```
 
 - **frontend** 디렉토리에서 `pnpm install`을 실행
-- `package.json` 및 `pnpm-lock.yaml` 기반으로 의존성을 설치합
+- `package.json` 및 `pnpm-lock.yaml` 기반으로 의존성을 설치
 
 ---
 
