@@ -32,6 +32,10 @@
             &emsp;작업 로그
         </summary>
         <ul>
+<li>
+<a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0“>
+</a>
+</li>
         </ul>
     </details>
 </details>
