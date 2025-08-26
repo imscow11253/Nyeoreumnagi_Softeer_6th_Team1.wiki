@@ -19,7 +19,14 @@
         </ul>
 <h3>&emsp;작업 로그</h3>
         <ul>
-            <li><a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0“>OpenApi Generator 적용기</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0">OpenApi Generator 적용기</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-github-action%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-CI-%EA%B5%AC%EC%B6%95,-husky-%EB%8F%84%EC%9E%85">github action을 이용한 프론트엔드 CI 구축, husky 도입</a></li>
+        </ul>
+<h3>&emsp;트러블 슈팅</h3>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%BC%B0%EC%9D%84-%EB%95%8C%EB%A7%8C-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EC%BD%94%EB%93%9C%EA%B0%80-%EC%9E%88%EB%8B%A4%E2%80%A6%3F">개발자도구를 켰을 때만 실행되는 코드가 있다…?</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EC%8A%A4%ED%81%AC%EB%A1%A4-%ED%9B%84-%EB%93%9C%EB%9E%98%EA%B7%B8-%EC%8B%9C-%EC%A2%8C%ED%91%9C%EA%B0%80-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C">스크롤 후 드래그 시 좌표가 맞지 않는 문제</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-React-useEffect-%EB%94%94%ED%8E%9C%EB%8D%98%EC%8B%9C-%EA%B2%BD%EA%B3%A0-%EB%94%94%EB%B2%84%EA%B9%85:-%EC%99%9C-%EC%96%B4%EB%96%A4-%ED%95%A8%EC%88%98%EB%8A%94-%EA%B2%BD%EA%B3%A0%EA%B0%80-%EC%97%86%EC%9D%84%EA%B9%8C%3F">React useEffect 디펜던시 경고 디버깅: 왜 어떤 함수는 경고가 없을까?</a></li>
         </ul>
 
 <h2>🤖 Backend</h2>
