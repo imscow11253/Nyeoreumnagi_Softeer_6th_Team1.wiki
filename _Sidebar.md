@@ -21,6 +21,7 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0">OpenApi Generator 적용기</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-github-action%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-CI-%EA%B5%AC%EC%B6%95,-husky-%EB%8F%84%EC%9E%85">github action을 이용한 프론트엔드 CI 구축, husky 도입</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-github-action,-AWS%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-CD-%EA%B5%AC%EC%B6%95">github action, AWS를 이용한 프론트엔드 CD 구축</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EB%82%A0%EC%94%A8-%EC%A0%95%EB%B3%B4-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B5%9C%EC%A0%81%ED%99%94">날씨 정보 페이지 API 최적화</a></li>
         </ul>
 <h3>&emsp;트러블 슈팅</h3>
