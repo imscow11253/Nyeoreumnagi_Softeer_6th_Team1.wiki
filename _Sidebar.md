@@ -3,10 +3,10 @@
     <ul>
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8">기능 명세</a></li>
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5B1%ED%8C%80%5D-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
+        <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%EC%9A%A9%EC%96%B4%EC%A7%91">용어 정리</a></li>
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C-%EB%AA%85%EC%84%B8">에러코드 명세</a></li>
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%ED%99%94%EB%AA%A9">화목한 우리팀</a></li>
     </ul>
-
 
 <h2>🐥 Frontend</h2>
 
@@ -16,23 +16,15 @@
            <li><a href="http://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">2. 적용 기술 선정</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0">3. 디렉토리 구조</a></li>
         </ul>
-
 <h3>&emsp;작업 로그</h3>
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0">OpenApi Generator 적용기</a></li>
-        </ul>
-
-<h3>&emsp;트러블슈팅</h3>
-        <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%BC%B0%EC%9D%84-%EB%95%8C%EB%A7%8C-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EC%BD%94%EB%93%9C%EA%B0%80-%EC%9E%88%EB%8B%A4%E2%80%A6%3F">개발자 도구를 켰을 때만 실행되는 코드가 있다</a></li>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-dnd-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%E2%80%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%ED%9B%84-%EB%93%9C%EB%9E%98%EA%B7%B8-%EC%8B%9C-%EC%A2%8C%ED%91%9C%EA%B0%80-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C">스크롤 후 드래그 시 좌표가 맞지 않는 문제</a></li>
+            <li><a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0“>OpenApi Generator 적용기</a></li>
         </ul>
 
 <h2>🤖 Backend</h2>
 
 <h3>&emsp;논의</h3>
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%ED%95%99%EC%8A%B5">Spring Batch에 대해서 공부해보자</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Refresh-Token%EC%97%90-%EB%8C%80%ED%95%9C-%EB%85%BC%EC%9D%98">Refresh Token을 UUID로 할까 JWT로 할까?</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4--%EC%A4%91-Writer-%EA%B5%AC%ED%98%84%EC%B2%B4-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95">Batch 프로세스 중 Writer 구현체 선택 과정</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch%EB%A5%BC-%EC%8D%A8%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0">우리가 Spring Batch를 써야하는 이유</a></li>
@@ -56,7 +48,6 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-Job%EC%9D%B4-%EC%9D%BC%ED%9A%8C%EC%9A%A9%EC%9C%BC%EB%A1%9C-%EC%93%B0%EC%9D%B4%EB%8A%94-%ED%98%84%EC%83%81..">Batch Job이 일회용으로 쓰이는 현상..</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-%EB%8F%8C%EB%A6%AC%EB%8B%A4%EA%B0%80-Deadlock-%EB%A7%8C%EB%82%9C-%EC%8D%B0">Batch 돌리다가 DeadLock 만난 썰</a></li>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Github-actions%EC%9D%98-%ED%85%8C%EC%8A%A4%ED%8A%B8%EA%B0%80-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%88%98%ED%96%89%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C">Github actions의 테스트가 제대로 수행되지 않는 문제</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EB%86%8D%EC%9E%91%EC%97%85-%EC%B6%94%EC%B2%9C-%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-N---1-%EC%BF%BC%EB%A6%AC-%EB%AC%B8%EC%A0%9C">농작업 추천 시 발생하는 N+1 쿼리 문제</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%97%AC%EB%9F%AC-Job%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EA%B0%99%EC%9D%80-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%88%98%EC%A0%95%ED%95%A0-%EB%95%8C,-%EB%8D%AE%EC%96%B4-%EC%93%B0%EC%97%AC%EC%A7%80%EB%8A%94-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EB%B0%8F-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0">여러 Job이 동시에 같은 테이블 수정할 때, 덮어 쓰여지는 오류 해결 및 성능 개선</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EB%8F%8C%EB%A6%B4-%EB%95%8C%EB%A7%88%EB%8B%A4-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%8B%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%3F">테스트를 돌릴 때마다 결과가 달라진다?</a></li>
