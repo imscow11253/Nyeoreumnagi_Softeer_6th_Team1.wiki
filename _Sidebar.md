@@ -7,7 +7,7 @@
     </ul>
 
 
-<h2>🐥 Frontend</h2>
+<h2>🐥 Frontend</h2>a
 
 <h3>&emsp;프로젝트 개요</h3>
         <ul>
@@ -47,5 +47,7 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-Job%EC%9D%B4-%EC%9D%BC%ED%9A%8C%EC%9A%A9%EC%9C%BC%EB%A1%9C-%EC%93%B0%EC%9D%B4%EB%8A%94-%ED%98%84%EC%83%81..">Batch Job이 일회용으로 쓰이는 현상..</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-%EB%8F%8C%EB%A6%AC%EB%8B%A4%EA%B0%80-Deadlock-%EB%A7%8C%EB%82%9C-%EC%8D%B0">Batch 돌리다가 DeadLock 만난 썰</a></li>
-            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%97%AC%EB%9F%AC-Job%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EA%B0%99%EC%9D%80-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%88%98%EC%A0%95%ED%95%A0-%EB%95%8C,-%EB%8D%AE%EC%96%B4-%EC%93%B0%EC%97%AC%EC%A7%80%EB%8A%94-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EB%B0%8F-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0">농작업 추천 시 발생하는 N+1 쿼리 문제</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EB%86%8D%EC%9E%91%EC%97%85-%EC%B6%94%EC%B2%9C-%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-N---1-%EC%BF%BC%EB%A6%AC-%EB%AC%B8%EC%A0%9C">농작업 추천 시 발생하는 N+1 쿼리 문제</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%EC%97%AC%EB%9F%AC-Job%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EA%B0%99%EC%9D%80-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%88%98%EC%A0%95%ED%95%A0-%EB%95%8C,-%EB%8D%AE%EC%96%B4-%EC%93%B0%EC%97%AC%EC%A7%80%EB%8A%94-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EB%B0%8F-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0">여러 Job이 동시에 같은 테이블 수정할 때, 덮어 쓰여지는 오류 해결 및 성능 개선</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EB%8F%8C%EB%A6%B4-%EB%95%8C%EB%A7%88%EB%8B%A4-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%8B%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%3F">테스트를 돌릴 때마다 결과가 달라진다?</a></li>
         </ul> 
