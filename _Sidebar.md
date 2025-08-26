@@ -6,7 +6,7 @@
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%EC%9A%A9%EC%96%B4%EC%A7%91">용어 정리</a></li>
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C-%EB%AA%85%EC%84%B8">에러코드 명세</a></li>
         <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%ED%98%91%EC%97%85-%EC%82%AC%EB%A1%80">서로 도움 받은 사례</a></li>
-        <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%ED%99%94%EB%AA%A9">화목한 우리팀</a></li>
+        <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%ED%99%94%EB%AA%A9">화목한 우리 팀</a></li>
     </ul>
 
 <h2>🐥 Frontend</h2>
