@@ -19,7 +19,7 @@
 
 <h3>&emsp;논의</h3>
         <ul>
-           <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">적용 기술 선정</a></li>
+           <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95-%EA%B3%BC%EC%A0%95">적용 기술 선정</a></li>
         </ul>
 
 <h3>&emsp;작업 로그</h3>
