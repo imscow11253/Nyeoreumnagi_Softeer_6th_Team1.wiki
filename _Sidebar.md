@@ -28,7 +28,7 @@
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%BC%B0%EC%9D%84-%EB%95%8C%EB%A7%8C-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EC%BD%94%EB%93%9C%EA%B0%80-%EC%9E%88%EB%8B%A4%E2%80%A6%3F">개발자도구를 켰을 때만 실행되는 코드가 있다…?</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EC%8A%A4%ED%81%AC%EB%A1%A4-%ED%9B%84-%EB%93%9C%EB%9E%98%EA%B7%B8-%EC%8B%9C-%EC%A2%8C%ED%91%9C%EA%B0%80-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C">스크롤 후 드래그 시 좌표가 맞지 않는 문제</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-React-useEffect-%EB%94%94%ED%8E%9C%EB%8D%98%EC%8B%9C-%EA%B2%BD%EA%B3%A0-%EB%94%94%EB%B2%84%EA%B9%85:-%EC%99%9C-%EC%96%B4%EB%96%A4-%ED%95%A8%EC%88%98%EB%8A%94-%EA%B2%BD%EA%B3%A0%EA%B0%80-%EC%97%86%EC%9D%84%EA%B9%8C%3F">React useEffect 디펜던시 경고 디버깅: 왜 어떤 함수는 경고가 없을까?</a></li>
-            <li><a href="">날씨 정보 페이지 API 에러 처리 및 ErrorBoundary 적용</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EB%82%A0%EC%94%A8-%EC%A0%95%EB%B3%B4-%ED%8E%98%EC%9D%B4%EC%A7%80-API-%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC-%EB%B0%8F-ErrorBoundary-%EC%A0%81%EC%9A%A9">날씨 정보 페이지 API 에러 처리 및 ErrorBoundary 적용</a></li>
         </ul>
 
 <h2>🤖 Backend</h2>
