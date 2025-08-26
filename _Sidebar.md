@@ -24,13 +24,14 @@
 <h3>&emsp;트러블슈팅</h3>
         <ul>
             <li><a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%BC%B0%EC%9D%84-%EB%95%8C%EB%A7%8C-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EC%BD%94%EB%93%9C%EA%B0%80-%EC%9E%88%EB%8B%A4%E2%80%A6%3F“>개발자 도구를 켰을 때만 실행되는 코드가 있다</a></li>
-            <li><a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-dnd-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%E2%80%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%ED%9B%84-%EB%93%9C%EB%9E%98%EA%B7%B8-%EC%8B%9C-%EC%A2%8C%ED%91%9C%EA%B0%80-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C“>개발자 도구를 켰을 때만 실행되는 코드가 있다</a></li>
+            <li><a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-dnd-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%E2%80%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%ED%9B%84-%EB%93%9C%EB%9E%98%EA%B7%B8-%EC%8B%9C-%EC%A2%8C%ED%91%9C%EA%B0%80-%EB%A7%9E%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C“>dnd 기능 구현 ‐ 스크롤 후 드래그 시 좌표가 맞지 않는 문제</a></li>
         </ul>
 
 <h2>🤖 Backend</h2>
 
 <h3>&emsp;논의</h3>
         <ul>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch-%ED%95%99%EC%8A%B5">Spring Batch에 대해서 공부해보자</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Refresh-Token%EC%97%90-%EB%8C%80%ED%95%9C-%EB%85%BC%EC%9D%98">Refresh Token을 UUID로 할까 JWT로 할까?</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Batch-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4--%EC%A4%91-Writer-%EA%B5%AC%ED%98%84%EC%B2%B4-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95">Batch 프로세스 중 Writer 구현체 선택 과정</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BBE%5D-Spring-Batch%EB%A5%BC-%EC%8D%A8%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0">우리가 Spring Batch를 써야하는 이유</a></li>
