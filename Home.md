@@ -4,12 +4,6 @@ HMG Softeer 6기 1조 `전과자들` 깃허브 위키 메인입니다.
 
 # 💁‍♂️ [서비스](https://www.nyeoreumnagi.site/)
 저희 팀의 서비스 링크입니다. 
-테스트 해볼 수 있는 유저 정보는 다음과 같습니다. 
-
-| id | `user001` |
-|---|---|
-|pw | `encodedPw1` |
-
 
 
 # 🤼‍♂️ [협업](https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%EB%85%80%EB%A6%84%EB%82%98%EA%B8%B0-%ED%98%91%EC%97%85)
