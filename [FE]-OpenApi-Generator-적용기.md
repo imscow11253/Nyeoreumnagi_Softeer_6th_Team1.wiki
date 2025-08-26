@@ -5,21 +5,22 @@
 ```bash
 pnpm install @openapitools/openapi-generator-cli -g
 
-openapi-generator-cli version # openapitools.json 생성?
+openapi-generator-cli version # openapitools.json 생성
 ```
 
 ### 2. **openapi-generator-cli 기본 세팅**
-
+package.json
 ```json
 {
 	"script": {
-		...
+		,,,
 		"generate" : "./generate_openapi_types.sh",
-		...
+		,,,
 	}
 }
 ```
-
+openapitools.json
+(`openapi-generator-cli version` 실행하면 자동으로 생성된다)
 ```json
 // openapitools.json(typescript-fetch version)
 {
@@ -30,7 +31,7 @@ openapi-generator-cli version # openapitools.json 생성?
   }
 }
 ```
-
+generate_openapi_types.sh
 ```bash
 #!/bin/sh
 
