@@ -17,6 +17,12 @@
            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">2. 적용 기술 선정</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0">3. 디렉토리 구조</a></li>
         </ul>
+
+<h3>&emsp;논의</h3>
+        <ul>
+           <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">적용 기술 선정</a></li>
+        </ul>
+
 <h3>&emsp;작업 로그</h3>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0">OpenApi Generator 적용기</a></li>
@@ -24,6 +30,7 @@
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-github-action,-AWS%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-CD-%EA%B5%AC%EC%B6%95">github action, AWS를 이용한 프론트엔드 CD 구축</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EB%82%A0%EC%94%A8-%EC%A0%95%EB%B3%B4-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B5%9C%EC%A0%81%ED%99%94">날씨 정보 페이지 API 최적화</a></li>
         </ul>
+
 <h3>&emsp;트러블 슈팅</h3>
         <ul>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%BC%B0%EC%9D%84-%EB%95%8C%EB%A7%8C-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EC%BD%94%EB%93%9C%EA%B0%80-%EC%9E%88%EB%8B%A4%E2%80%A6%3F">개발자도구를 켰을 때만 실행되는 코드가 있다…?</a></li>
