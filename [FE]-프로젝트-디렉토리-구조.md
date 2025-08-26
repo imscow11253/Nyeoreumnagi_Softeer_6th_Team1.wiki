@@ -47,7 +47,6 @@ frontend
 ## **/ src**
 
 > top-level 디렉토리
-> ??
 
 <img width="528" height="663" alt="image" src="https://github.com/user-attachments/assets/3f808bb6-4121-4c53-a24a-ed5179c8db62" />
 
@@ -55,7 +54,7 @@ frontend
 ### / apis
 
 - API 통신을 담당하는 함수들을 저장
-    - `shared` 폴더:
+    - `shared` 폴더: 공통 API 유틸리티 및 설정
     - 백엔드에서 정의한 도메인 별로 파일 분리
 
 ```
@@ -75,9 +74,9 @@ frontend
 ### / assets
 
 - 프로젝트에서 사용하는 정적 자산들을 저장
-    - `iconComponents` 폴더
-    - `icons` 폴더: 디자이너 제공 단순 아이콘 svg 파일
-    - `images` 폴더:
+    - `iconComponents` 폴더: SVGR로 변환된 React 컴포넌트 형태의 아이콘들
+    - `icons` 폴더: 단순 아이콘 svg 파일 카테고리별 저장
+    - `images` 폴더: 좀 복잡한 일러스트/그래픽 이미지 스타일의 svg 파일
 
 ```
 ├── iconComponents
@@ -94,8 +93,8 @@ frontend
 ### / components
 
 - 여러 곳에서 재사용 가능한 UI 컴포넌트들을 저장
-    - `common` 폴더
-    - 
+    - `common` 폴더: 전역에서 어디서든 끼워 넣는 글로벌 베이스 UI
+    - 그 외: 페이지/도메인 독립 범용 컴포넌트
 
 ```
 ├── common
@@ -167,6 +166,8 @@ frontend
 ### / pages
 
 - 페이지별 패키지들을 저장
+    - url 기준으로 페이지 분리
+    - 각 페이지를 기능 패키지로 묶고, 내부 `components/hooks/utils`는 그 페이지 전용(외부 참조 금지)으로 캡슐화해 → 변경 책임을 화면 단위로 묶음
 
 ```
 ├── homePage
@@ -231,6 +232,7 @@ frontend
 ### / types
 
 - 타입 정의들을 저장
+    - `openapiGenerator` 폴더: openapi-generator를 활용한 자동 타입 생성
 
 ```
 ├── openapiGenerator
@@ -259,4 +261,3 @@ frontend
 ├── groupDataRecordUtil.ts
 └── koreanParticleUtil.ts
 ```
-
