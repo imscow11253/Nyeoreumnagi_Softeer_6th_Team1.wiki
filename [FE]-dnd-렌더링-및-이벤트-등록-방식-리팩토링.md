@@ -7,9 +7,11 @@ api를 연동, 충돌 감지 후 이동 로직을 추가한 이후로 드래그 
 관련 PR: https://github.com/softeerbootcamp-6th/Team1-ImSnacks/pull/456 #456
 
 https://github.com/user-attachments/assets/cf8eebf1-d920-4eb8-ba51-78866d63c149
+
 변경 전
 
 https://github.com/user-attachments/assets/b57708a7-c211-41a7-b09c-79ce2154177f
+
 변경 후
 
 ---
