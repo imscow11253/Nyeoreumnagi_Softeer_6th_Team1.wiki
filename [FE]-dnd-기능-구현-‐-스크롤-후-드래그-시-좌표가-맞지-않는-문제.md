@@ -134,7 +134,3 @@ const handlePointerMove = useCallback(
 - 해결 방법 → 컨테이너의 scrollOffset을 저장하고,
   - 드래그 시작·중·끝 모두 좌표 계산에 scrollOffset을 반영.
 - 효과 → 스크롤을 해도 마우스와 블록 위치가 항상 일치하며, 시간 계산도 정확해짐.
-
----
-
-## 📌 해결
