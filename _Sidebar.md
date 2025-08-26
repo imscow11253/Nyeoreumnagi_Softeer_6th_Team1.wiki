@@ -24,7 +24,7 @@
         <ul>
            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%B3%B8-%EC%A0%95%EB%B3%B4">1. 프로젝트 기본 정보</a></li>
            <li><a href="http://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">2. 적용 기술 선정</a></li>
-<li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0">3. 디렉토리 구조</a></li>
+<li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0">3. 디렉토리 구조</a></li>
         </ul>
     </details>
     <details>
