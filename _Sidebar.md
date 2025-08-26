@@ -16,11 +16,12 @@
            <li><a href="http://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%E2%80%90-%EC%A0%81%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">2. 적용 기술 선정</a></li>
             <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0">3. 디렉토리 구조</a></li>
         </ul>
+
 <h3>&emsp;작업 로그</h3>
         <ul>
             <li><a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0“>OpenApi Generator 적용기</a></li>
         </ul>
-        </ul>
+
 <h3>&emsp;트러블슈팅</h3>
         <ul>
             <li><a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%BC%B0%EC%9D%84-%EB%95%8C%EB%A7%8C-%EC%8B%A4%ED%96%89%EB%90%98%EB%8A%94-%EC%BD%94%EB%93%9C%EA%B0%80-%EC%9E%88%EB%8B%A4%E2%80%A6%3F“>개발자 도구를 켰을 때만 실행되는 코드가 있다</a></li>
