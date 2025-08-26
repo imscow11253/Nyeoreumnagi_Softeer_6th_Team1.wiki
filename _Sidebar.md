@@ -18,7 +18,8 @@
         </ul>
 <h3>&emsp;작업 로그</h3>
         <ul>
-            <li><a href=“https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0“>OpenApi Generator 적용기</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%255BFE%255D-OpenApi-Generator-%EC%A0%81%EC%9A%A9%EA%B8%B0">OpenApi Generator 적용기</a></li>
+            <li><a href="https://github.com/softeerbootcamp-6th/Team1-ImSnacks/wiki/%5BFE%5D-github-action%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-CI-%EA%B5%AC%EC%B6%95,-husky-%EB%8F%84%EC%9E%85">github action을 이용한 프론트엔드 CI 구축, husky 도입</a></li>
         </ul>
 
 <h2>🤖 Backend</h2>
