@@ -20,15 +20,28 @@
 이게 가능한 이유는 MVCC 때문이다. Multi-Version Concurrency Control 의 약자로, 특정 SQL 쿼리가 실행되어서 데이터가 변경될 때, 변경되기 이전의 데이터를 undo 공간에 남겨두고 이걸 참고하게 해서 Repeatable Read를 보장하는 것이다. 
 
 근데 Repeatable Read에서 Phantom Read가 발생할 수 있다. 
+
 <img width="482" height="381" alt="image" src="https://github.com/user-attachments/assets/d4a84946-1de3-4ec1-aa7f-90e8394da6b3" />
 
-주로 select을 하는 중에 다른 트랜잭션에서 Insert/Delete 연산을 하면 발생한다. 이떄도 undo를 참고하면 해결할 수 있긴 한데..
+주로 select을 하는 중에 다른 트랜잭션에서 Insert/Delete 연산을 하면 발생한다. 이떄도 undo를 참고하면 해결할 수 있긴 한데.. SELECT FOR SHARE/UPDATE 같이 record에 lock을 걸어야 하는 경우는 undo를 참고할 수가 없다. undo는 only-read 라서 lock을 지원하지 않기 때문이다. 
 
-SELECT FOR SHARE/UPDATE 같이 record에 lock을 걸어야 하는 경우는 undo를 참고할 수가 없다. undo는 only-read 라서 lock을 지원하지 않기 때문이다. 
+MySQL은 이러한 Phantom Read를 방지하기 위해서 Gap Lock을 사용한다. 
 
-lock은 record를 기준으로 
+## 📌 Gap Lock이 뭔데?
 
-### Read Committed
+<img width="530" height="309" alt="image" src="https://github.com/user-attachments/assets/28f44997-dfbc-43d8-b8d0-f829f09f9ff8" />
 
-### Read UnCommitted
+Gap Lock을 한마디로 표현하면 '실제 존재하지 않는 레코드 공간(간격)을 잠그는 것'이다. 주목해야할 점은 record가 아니라 간격 자체를 잠근하다는 것이다. 
+
+위의 Transaction 예제에서 2번 Transaction이 id > 50인 record에 대해서 select을 한다. 이때 id > 50인 모든 간격에 대해서 Gap Lock을 걸게 되면 1번 Transaction은 Gap Lock에 의해서 Insert를 할 수 없다. 그래서 Phantom Read를 방지하는 것이다. 
+
+
+### Gap Lock의 목적
+
+1. Repeatable Read 격리 수준 보장
+2. Replication 일관성 보장 (Binary Log Format = Statement 또는 Mixed)
+3. Foreign Key 일관성 보장
+
+1번은 위의 Transaction 예시에서 설명을 했다. 
+
 
