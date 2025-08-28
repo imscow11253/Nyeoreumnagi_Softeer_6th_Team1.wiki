@@ -36,12 +36,23 @@ Gap Lock을 한마디로 표현하면 '실제 존재하지 않는 레코드 공�
 위의 Transaction 예제에서 2번 Transaction이 id > 50인 record에 대해서 select을 한다. 이때 id > 50인 모든 간격에 대해서 Gap Lock을 걸게 되면 1번 Transaction은 Gap Lock에 의해서 Insert를 할 수 없다. 그래서 Phantom Read를 방지하는 것이다. 
 
 
-### Gap Lock의 목적
+## 📌 Gap Lock의 목적
+
+MySQL에서는 Repeatable Read를 보장하기 위함도 있지만 다양한 곳에서 Gap Lock이 사용된다. 
 
 1. Repeatable Read 격리 수준 보장
 2. Replication 일관성 보장 (Binary Log Format = Statement 또는 Mixed)
 3. Foreign Key 일관성 보장
 
 1번은 위의 Transaction 예시에서 설명을 했다. 
+
+2번은 좀 재밌는데 처음 안 사실이 많다. MySQL은 availability를 위해서 데이터 Replication을 가지는데, 실제 데이터를 복제해서 저장하는 것이 아니라 실행된 SQL query를 저장해둔다. 이를 Binary Log 파일이라고 한다. 이때 binary log 파일을 어떤 형식으로 저장할지 설정할 수 있는데 STATEMENT, ROW, MIXED로 나뉜다. 
+
+STATEMENT와 MIXED는 실행된 SQL 문장을 기록한다. 이떄 SQL 실행 순서와 실제 DB에 적용된 순서를 보장하기 위해서 Gap Lock이 사용된다. 
+
+<img width="702" height="150" alt="image" src="https://github.com/user-attachments/assets/883ad2a0-3d7d-4abc-9e2a-2e05ce50c6b6" />
+
+여기에서 Gap Lock이 없으면 실제 SQL 실행 순서는 Transaction 1 -> Transaction 2 로 binary 로그가 기록되지만, 실제 DB에 실행된 순서는 Transaction 1 begin -> Transaction 2 begin & commit -> Transaction 1 commit이 될 수 있다. 
+
 
 
