@@ -3,5 +3,32 @@
 ## 📌 DB 트랜잭션 격리 수준
 
 ### Serializable
+<img width="451" height="440" alt="image" src="https://github.com/user-attachments/assets/b326d4fb-0e6a-464e-9564-56f8f499b885" />
 
-### 
+가장 높은 격리 수준으로, 각 트랜잭션이 순차적으로 실행된다. 이전 Transaction이 commit, rollback 되어야만 다음 Transaction이 동작할 수 있다. 
+
+특징 
+- 트랜잭션이 직렬적으로 동작하므로 Dirty Read, Non-repeatable Read, Phantom Read 모두 방지
+- 단, 트랜잭션이 동시 실행이 되지 않으므로 동시성이나 성능이 매우 떨어진다. 
+- 극단적으로 안전한 작업이 필요한 경우에만 사용해야 한다. 
+
+### Repeatable Read
+<img width="454" height="483" alt="image" src="https://github.com/user-attachments/assets/c2def082-dd6a-4724-b4b1-83ea37a248b1" />
+
+두번째로 높은 격리 수준으로, begin 하는 시점의 데이터 버전을 해당 트랜잭션이 실행되는 동안 보장한다. 만약 특정 트랜잭션이 시작할 떄 id가 2인 사람의 이름이 '규현'이면, 그 트랜잭션이 살아았는 동안은 다른 트랜잭션이 id 2번인 사람의 이름을 바꾸어도 계속 '규현'으로 읽을 수 있다. 
+
+이게 가능한 이유는 MVCC 때문이다. Multi-Version Concurrency Control 의 약자로, 특정 SQL 쿼리가 실행되어서 데이터가 변경될 때, 변경되기 이전의 데이터를 undo 공간에 남겨두고 이걸 참고하게 해서 Repeatable Read를 보장하는 것이다. 
+
+근데 Repeatable Read에서 Phantom Read가 발생할 수 있다. 
+<img width="482" height="381" alt="image" src="https://github.com/user-attachments/assets/d4a84946-1de3-4ec1-aa7f-90e8394da6b3" />
+
+주로 select을 하는 중에 다른 트랜잭션에서 Insert/Delete 연산을 하면 발생한다. 이떄도 undo를 참고하면 해결할 수 있긴 한데..
+
+SELECT FOR SHARE/UPDATE 같이 record에 lock을 걸어야 하는 경우는 undo를 참고할 수가 없다. undo는 only-read 라서 lock을 지원하지 않기 때문이다. 
+
+lock은 record를 기준으로 
+
+### Read Committed
+
+### Read UnCommitted
+
