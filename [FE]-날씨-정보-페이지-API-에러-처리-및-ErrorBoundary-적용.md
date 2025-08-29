@@ -57,3 +57,32 @@ retry: failureCount => {
 API 호출에 성공했을 때는 데이터를 캐싱해두고 하루 동안 다시 API를 호출하지 않아야 하는데 가끔씩 API를 호출하는 오류가 발생했다.
 
 원인은 `gcTime=1000` 으로 설정해두었기 때문이라고 보인다.
+
+바보다.
+
+gcTime은 컴포넌트가 언마운트 된 후 캐싱이 유지되는 시간인데 1초로 해놓으니 당연히 캐싱이 사라지고 API를 호출할 것이다.
+
+~~근데 왜 되는 경우도 있고 안되는 경우도 있는 거지…?~~
+
+## 해결 방법
+
+```tsx
+queryFn: async () => {
+      try {
+        const result = await queryFn();
+        return result;
+      } catch (error) {
+        // 재시도 횟수를 확인하여 최종 실패 시에만 캐시 제거
+        const query = queryClient.getQueryState(queryKey);
+        if (query && query.fetchFailureCount >= 2) {
+          // 모든 재시도가 끝난 후 캐시에서 제거
+          setTimeout(() => {
+            queryClient.removeQueries({ queryKey });
+          }, 100);
+        }
+        throw error;
+      }
+    },
+    staleTime: 24 * 60 * 60 * 1000,
+    gcTime: 24 * 60 * 60 * 1000,
+```
