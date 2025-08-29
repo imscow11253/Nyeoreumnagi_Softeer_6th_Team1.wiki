@@ -46,13 +46,18 @@ MySQL에서는 Repeatable Read를 보장하기 위함도 있지만 다양한 곳
 
 1번은 위의 Transaction 예시에서 설명을 했다. 
 
-2번은 좀 재밌는데 처음 안 사실이 많다. MySQL은 availability를 위해서 데이터 Replication을 가지는데, 실제 데이터를 복제해서 저장하는 것이 아니라 실행된 SQL query를 저장해둔다. 이를 Binary Log 파일이라고 한다. 이때 binary log 파일을 어떤 형식으로 저장할지 설정할 수 있는데 STATEMENT, ROW, MIXED로 나뉜다. 
+<img width="482" height="381" alt="image" src="https://github.com/user-attachments/assets/d4a84946-1de3-4ec1-aa7f-90e8394da6b3" />
+
+위의 상태에서 id가 50 초과인 정보를 select 하는 경우에 id > 50인 구간에 대해서 Gap Lock을 걸게 된다. 이때 Gap Lock에 의해서 첫 번째 트랜잭션이 insert 연산을 할 수 없게 되고 Repeatable Read를 보장하게 되는 것이다. 
+
+2번은 좀 재밌는데 처음 안 사실이 많다. MySQL은 availability를 위해서 데이터 Replication을 가지는데, 실제 데이터를 복제해서 저장하는 것이 아니라 실행된 SQL query를 저장해두거나 row 단위로 실행 작업을 저장한다. 이를 Binary Log 파일이라고 한다. 이때 binary log 파일을 어떤 형식으로 저장할지 설정할 수 있는데 STATEMENT, ROW, MIXED로 나뉜다. 
 
 STATEMENT와 MIXED는 실행된 SQL 문장을 기록한다. 이떄 SQL 실행 순서와 실제 DB에 적용된 순서를 보장하기 위해서 Gap Lock이 사용된다. 
 
 <img width="702" height="150" alt="image" src="https://github.com/user-attachments/assets/883ad2a0-3d7d-4abc-9e2a-2e05ce50c6b6" />
 
 여기에서 Gap Lock이 없으면 실제 SQL 실행 순서는 Transaction 1 -> Transaction 2 로 binary 로그가 기록되지만, 실제 DB에 실행된 순서는 Transaction 1 begin -> Transaction 2 begin & commit -> Transaction 1 commit이 될 수 있다. 
+
 
 
 
