@@ -94,3 +94,29 @@ if [ -f .env ]; then
   export $(cat .env | grep -v '^#' | xargs)
 fi
 ```
+
+
+### 3. 실질적으로 만들어 내는 타입들이 이상하다?
+
+[문제]
+
+우리에게 필요한건 단순한 response, enum과 같은 타입인데 불필요한 데이터(Runntime, HttpClient)를 너무 많이 만들어 준다...
+
+[해결]
+
+Generator 변경 및 스크립트로 커스텀
+
+`GENERATOR="typescript"`
+
+
+**스크립트 주요 단계**
+1. 스펙/출력 기본 설정: .env 로드 → SPEC_URL=${VITE_API_URL}/v3/api-docs; models만 생성하도록 옵션 지정(+ string+binary/file/HttpFile → Blob 매핑).
+2. 생성 위치: 임시 폴더에 openapi-generator-cli로 TypeScript 모델만 생성.
+3. 동기화: 임시 폴더의 models만 OUT_DIR/models로 복사.
+4. 정리 1: ObjectSerializer.ts 삭제.
+5. 정리 2: 모든 모델 파일에서 HttpFile import 제거 + HttpFile → Blob 치환(잔여 쉼표도 정리).
+6. 중요 변환: export enum X { ... } 를
+7. export const X = { ... } as const; + export type X = typeof X[keyof typeof X]; 로 일괄 변환(TS1294/isolatedDeclarations 대응).
+8. 배럴 구성: models/all.ts에 모든 모델 export * 수집 → 루트 index.ts에서 ./models/all 재노출.
+9. (불필요한 상위 파일/폴더 제거, models/index.ts는 삭제)
+
